@@ -93,6 +93,16 @@
 
 ---
 
+## `$ cat CLAUDE.md`
+
+<p align="center">
+  <img src="./assets/principles.svg" width="960" alt="Cómo trabajo: prioridades, principios KISS, DRY, SOLID, YAGNI, 12-Factor, Clean Architecture, arquitectura por capas y mindset"/>
+</p>
+
+<p align="center"><sub><code>el mismo CLAUDE.md con el que guío a mis agentes de IA · simple &gt; clever</code></sub></p>
+
+---
+
 ## `$ gh status --me`
 
 <p align="center">
