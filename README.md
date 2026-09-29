@@ -90,7 +90,7 @@
 ## `$ gh status --me`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlejandroVegaFullstackDev&show_icons=true&hide_border=true&bg_color=050507&title_color=ff003c&text_color=f4f4f6&icon_color=ff003c" width="60%" alt="Estadísticas de GitHub"/>
+  <img src="https://streak-stats.demolab.com?user=AlejandroVegaFullstackDev&locale=es&hide_border=true&background=050507&stroke=1c1c24&ring=ff003c&fire=ff003c&currStreakNum=f4f4f6&sideNums=f4f4f6&currStreakLabel=ff003c&sideLabels=b9b9c4&dates=6e6e82" width="60%" alt="Racha de contribuciones en GitHub"/>
 </p>
 
 ---
