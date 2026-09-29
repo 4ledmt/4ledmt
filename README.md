@@ -70,9 +70,15 @@
         <img src="https://cdn.simpleicons.org/pytest/ff003c" height="48" alt="pytest"><br>
         <sub><code>Jest · pytest · PHPUnit · GitHub Actions</code></sub>
       </td>
-      <td valign="top"><code>╰─ ⌁ tools:</code><br><br>
+      <td valign="top"><code>├─ ⌁ tools:</code><br><br>
         <img src="https://skillicons.dev/icons?i=git,github,gitlab,selenium&theme=dark" alt="Git, GitHub, GitLab y Selenium"><br>
         <sub><code>Git · GitHub · GitLab · Selenium · Power BI · Scrum · Kanban</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top"><code>╰─ ✺ ai_tools:</code><br><br>
+        <img src="./assets/ai-tools.svg" height="48" alt="Claude, ChatGPT, DeepSeek y OpenCode"><br>
+        <sub><code>Claude · Claude Code · ChatGPT · DeepSeek · OpenCode</code></sub>
       </td>
     </tr>
   </tbody>
