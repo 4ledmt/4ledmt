@@ -106,7 +106,7 @@
 ## `$ gh status --me`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AlejandroVegaFullstackDev&locale=es&hide_border=true&background=050507&stroke=1c1c24&ring=ff003c&fire=ff003c&currStreakNum=f4f4f6&sideNums=f4f4f6&currStreakLabel=ff003c&sideLabels=b9b9c4&dates=6e6e82" width="60%" alt="Racha de contribuciones en GitHub"/>
+  <img src="https://streak-stats.demolab.com?user=4ledmt&locale=es&hide_border=true&background=050507&stroke=1c1c24&ring=ff003c&fire=ff003c&currStreakNum=f4f4f6&sideNums=f4f4f6&currStreakLabel=ff003c&sideLabels=b9b9c4&dates=6e6e82" width="60%" alt="Racha de contribuciones en GitHub"/>
 </p>
 
 ---
@@ -121,7 +121,7 @@
 <a href="https://www.linkedin.com/in/alejandrovega-stackblend/">
   <img src="https://img.shields.io/badge/LinkedIn-050507?style=for-the-badge&logo=linkedin&logoColor=ff003c" alt="LinkedIn">
 </a>&nbsp;&nbsp;
-<a href="https://github.com/AlejandroVegaFullstackDev">
+<a href="https://github.com/4ledmt">
   <img src="https://img.shields.io/badge/GitHub-050507?style=for-the-badge&logo=github&logoColor=ff003c" alt="GitHub">
 </a>
 
