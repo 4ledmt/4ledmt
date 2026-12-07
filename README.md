@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=24&amp;duration=2600&amp;pause=900&amp;color=FF003C&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Alejandro+Vega+%E2%80%94+Senior+Full+Stack+Developer%3BAPIs+%C2%B7+Automatizaci%C3%B3n+%C2%B7+Datos+%C2%B7+Cloud%3BTypeScript+%E2%80%A2+Python+%E2%80%A2+NestJS+%E2%80%A2+React%3BLinux+-+Caf%C3%A9+-+M%C3%BAsica+-+C%C3%B3digo" alt="Texto animado con el perfil de Alejandro"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=AlejandroVegaFullstackDev&style=flat&color=ff003c&label=profile+views" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=4ledmt&style=flat&color=ff003c&label=profile+views" alt="profile views"/>
 
 </div>
 
